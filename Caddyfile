@@ -1,0 +1,11 @@
+spfpay.epic.gt {
+  encode zstd gzip
+
+  handle_path /health {
+    reverse_proxy app:3000
+  }
+
+  handle {
+    reverse_proxy app:3000
+  }
+}
