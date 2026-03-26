@@ -8,6 +8,12 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "express": "^4.21.2"
+    "express": "^4.21.2",
+    "@shopify/shopify-api": "^13.1.0",
+    "pg": "^8.11.3",
+    "dotenv": "^16.4.5",
+    "uuid": "^9.0.1",
+    "node-fetch": "^2.7.0",
+    "axios": "^1.6.7"
   }
 }
